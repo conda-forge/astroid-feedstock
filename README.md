@@ -5,7 +5,7 @@ Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/astroid-feedsto
 
 Home: https://pypi.org/project/astroid/
 
-Package license: LGPL-2.1-only
+Package license: LGPL-2.1-or-later
 
 Summary: An abstract syntax tree for Python with inference support.
 

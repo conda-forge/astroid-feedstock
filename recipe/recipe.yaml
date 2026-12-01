@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.3.4"
+  version: "4.4.0"
 
 package:
   name: astroid
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/astroid/astroid-${{ version }}.tar.gz
-  sha256: d515a105722b72098bbe82d430d65e635f742b6cbac3bdfaf8b7c188b87c5e39
+  sha256: 71209faedbcdf7e1dac69e371fcc243bc17fbed08c605e6578bb706bb8408b6a
 
 build:
-  number: 1
+  number: 0
   skip: match(python, "<3.10")
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 

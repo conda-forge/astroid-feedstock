@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "4.4.0"
+  version: "4.4.1"
 
 package:
   name: astroid
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/a/astroid/astroid-${{ version }}.tar.gz
-  sha256: 71209faedbcdf7e1dac69e371fcc243bc17fbed08c605e6578bb706bb8408b6a
+  sha256: 952df3bf8027f232a88cbb723d76add49f3f1a6a6876052489154b835095c82b
 
 build:
   number: 0
